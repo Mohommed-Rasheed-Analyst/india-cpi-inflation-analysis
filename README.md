@@ -2,7 +2,7 @@
 
 An Excel case study on India's consumer price inflation, built from government data with Power Query and formulas only. It answers five questions about what drives inflation, when it peaked, how COVID changed it, and how closely it follows crude oil.
 
-![Overview](images/overview_sheet.png))
+![Overview](images/overview_sheet.png)
 
 ## Questions and answers
 
