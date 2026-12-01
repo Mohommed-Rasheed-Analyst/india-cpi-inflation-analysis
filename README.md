@@ -52,6 +52,15 @@ Open `India_CPI_Inflation_Case_Study.xlsx` and start at the **Overview** sheet.
 
 **A note on charts:** the charts on the Overview sheet are static pictures so the layout looks the same on any computer. The live, formula-linked charts are on each analysis sheet.
 
+## Charts
+
+![Basket share](images/basket_share.png)
+![Year-on-year inflation](images/yoy_inflation.png)
+![Food drivers](images/food_drivers.png)
+![COVID impact](images/covid_impact.png)
+![Oil correlation](images/oil_correlation.png)
+![Oil scatter](images/oil_scatter.png)
+
 ## Limits
 
 - **Weights are equal, not official.** The real CPI uses official weights, so basket shares here are an illustration.
